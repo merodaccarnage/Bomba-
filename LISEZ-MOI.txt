@@ -1,0 +1,27 @@
+BOMBA, plan d'épargne (application web qui fonctionne hors ligne)
+
+Contenu du dossier
+- index.html : l'application
+- manifest.webmanifest : nom, couleurs et icônes pour l'installation
+- sw.js : le fichier qui permet l'utilisation sans connexion
+- icons/ : le logo (SVG) et les icônes (PNG)
+
+Mettre l'application en ligne (obligatoire, une seule fois)
+L'installation et le mode hors ligne ne marchent que si l'application est servie en HTTPS.
+Option simple : Netlify Drop (app.netlify.com/drop). Glisse le dossier "bomba" dans la page, tu obtiens un lien en https.
+Autre option : GitHub Pages (dépôt public, puis Settings > Pages).
+
+Ensuite, sur le téléphone
+1. Ouvre le lien une première fois avec internet.
+2. Android (Chrome) : touche « Installer l'application ».
+   iPhone (Safari) : Partager > Sur l'écran d'accueil.
+3. Après cela, l'application s'ouvre sans connexion.
+
+Changer le nom
+Remplace « Bomba » dans index.html (titre, en-tête, apple-mobile-web-app-title) et dans manifest.webmanifest.
+
+Après chaque modification des fichiers
+Change VERSION dans sw.js (par exemple bomba-v2), sinon les téléphones gardent l'ancienne version.
+
+Données
+Les cases cochées sont enregistrées sur chaque appareil. Pour passer d'un téléphone à l'autre, utilise « Copier ma sauvegarde » puis « Importer » dans la section 5 de l'application.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bomba">
+  <rect width="512" height="512" rx="112" fill="#1d7a4b"/>
+  <ellipse cx="256" cy="424" rx="132" ry="22" fill="#0f4a2c" opacity=".55"/>
+  <circle cx="256" cy="254" r="150" fill="#f0b73a"/>
+  <circle cx="256" cy="254" r="150" fill="none" stroke="#c98a0a" stroke-width="14"/>
+  <circle cx="256" cy="254" r="116" fill="none" stroke="#c98a0a" stroke-width="6" stroke-dasharray="3 14" stroke-linecap="round"/>
+  <path d="M192 258 L238 304 L324 208" fill="none" stroke="#1d7a4b" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
